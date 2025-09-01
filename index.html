@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, maximum-scale=1.0, user-scalable=no">
+  <title>FinBot MiniApp</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>💰 FinBot</h1>
+      <div class="balance">
+        <span>Текущий баланс:</span>
+        <h2 id="balance">12 500 000 сум</h2>
+      </div>
+    </header>
+
+    <main id="content"></main>
+
+    <nav>
+      <button class="active" onclick="showPage('home')">🏠 Главная</button>
+      <button onclick="showPage('stats')">📊 Статистика</button>
+      <button onclick="showPage('goals')">🎯 Цели</button>
+      <button onclick="showPage('budget')">💵 Бюджет</button>
+      <button onclick="showPage('settings')">⚙️</button>
+    </nav>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
